@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fomovla"
+version = "1.0.0"
+description = "Foresight and motion supervision for vision-language-action policies"
+requires-python = ">=3.10"
+license = "MIT AND Apache-2.0"
+license-files = ["LICENSE", "LICENSES/*.txt"]
+dynamic = ["dependencies"]
+
+[project.optional-dependencies]
+training = ["deepspeed==0.16.9; platform_system == 'Linux'"]
+eval = ["tyro", "imageio[ffmpeg]", "opencv-python<4.12", "gymnasium", "pydantic>=2"]
+test = ["pytest"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+include = ["fomovla*", "benchmarks*", "tools*"]
+
+[tool.setuptools.package-data]
+"benchmarks.libero" = ["*.json"]
+"benchmarks.robocasa" = ["*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
