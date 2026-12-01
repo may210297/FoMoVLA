@@ -231,12 +231,6 @@ python -m tools.visualize.render_foresight_and_tracks_robocasa \
 
 **FoMoVLA** is built directly upon the modular **[StarVLA](https://github.com/starVLA/starVLA)** open-source codebase. We sincerely thank the StarVLA authors and community for providing a clean, extensible foundation for Vision-Language-Action research.
 
-We also gratefully acknowledge the open-source contributions of:
-- **[Qwen3-VL](https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct)** for the pretrained vision-language backbone;
-- **[CoTracker-v3](https://github.com/facebookresearch/co-tracker)** for the dense/sparse 2D point tracking teacher;
-- **[Isaac-GR00T](https://github.com/NVIDIA/Isaac-GR00T)** for the flow-matching DiT action head design and humanoid tabletop simulation assets;
-- **[LIBERO](https://github.com/Lifelong-Robot-Learning/LIBERO)**, **[LIBERO-Plus](https://github.com/sylvestf/LIBERO-plus)**, and **[RoboCasa](https://github.com/robocasa/robocasa)** for the robotic manipulation benchmarks and simulation environments.
-
 ---
 
 ## Citation
